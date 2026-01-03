@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: user-service
+
+  datasource:
+    url: jdbc:h2:mem:userdb
+  jpa:
+    hibernate:
+      ddl-auto: create-drop

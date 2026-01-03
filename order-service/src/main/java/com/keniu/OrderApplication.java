@@ -4,10 +4,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class DatabasePerServiceApplication {
+public class OrderApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(DatabasePerServiceApplication.class, args);
-	}
-
+    static void main(String[] args) {
+        SpringApplication.run(OrderApplication.class, args);
+    }
 }
